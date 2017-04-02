@@ -7,4 +7,5 @@
 
 * [[Navigation with -n |NorthwindModel-V4-n]]
 * [[JsonProperty with camelCase|NorthwindModel-V4-j-camel]]
+* [[Attributes:key required table|NorthwindModel-V4-key]]
 
