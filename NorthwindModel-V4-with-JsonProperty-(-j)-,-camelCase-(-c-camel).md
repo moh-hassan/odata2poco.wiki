@@ -1,5 +1,5 @@
        Command:
-       o2pgen -r http://services.odata.org/V4/Northwind/Northwind.svc/ -n	
+       o2pgen -r http://services.odata.org/V4/Northwind/Northwind.svc/ -j -c camel	
 
 
      //------------------------------------------------------------------------------
