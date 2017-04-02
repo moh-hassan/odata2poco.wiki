@@ -1,13 +1,18 @@
-option | function
+### Command Line Reference:
+You can use the short name prefixed by one dash e.g -r or the long name prefixed by double dash e.g --url
+The only required option is -r.
+The following table describe the different options.
+
+option | Description
 -------|---------
--r, --url|**Required**. URL of OData feed.
-  -u, --user|User name for authentication.
-  -p, --password|password for authentication.
-  -f, --filename| filename to save generated c# code (Default: poco.cs).
-  -x, --metafile|      Xml filename to save metadata.
-  -v, --verbose|        Prints C# code to standard output.
-  -d, --header|         List  http header of the service
-  -l, --list|           List POCO classes to standard output.
+_-r, --url_|**Required**. URL of OData feed.
+_-u, --user_|User name for authentication.
+_-p, --password_|password for authentication.
+_-f, --filename_| filename to save generated c# code (Default: poco.cs).
+_-x, --metafile_|      Xml filename to save metadata.
+_-v, --verbose_|        Prints C# code to standard output.
+_-d, --header_|         List  http header of the service
+_-l, --list_|           List POCO classes to standard output.
 **Controling Model Generation:**
   -k, --key|           Add Key attribute [Key] to the property.
   -t, --table|          Add [Table] attribute to the property.
