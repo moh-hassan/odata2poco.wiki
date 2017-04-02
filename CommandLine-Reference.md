@@ -1,0 +1,22 @@
+option | function
+-------|---------
+-r, --url|**Required**. URL of OData feed.
+  -u, --user|User name for authentication.
+  -p, --password|password for authentication.
+  -f, --filename| filename to save generated c# code (Default: poco.cs).
+  -x, --metafile|      Xml filename to save metadata.
+  -v, --verbose|        Prints C# code to standard output.
+  -d, --header|         List  http header of the service
+  -l, --list|           List POCO classes to standard output.
+**Controling Model Generation:**
+  -k, --key|           Add Key attribute [Key] to the property.
+  -t, --table|          Add [Table] attribute to the property.
+  -q, --required|       Add [Required] attribute to the property.
+  -n, --navigation|     Add navigation properties
+  -e, --eager|          Add the virtual modifier to the property (for lazy Loading)
+  -b, --nullable|       Add nullable symbol to the data types e.g int? (if it's nullable in the model)
+  -i, --inherit|       for class inheritance from  Base Class and/or interfaces
+  -m, --namespace|     A namespace prefix for the OData namespace(the default using the namspace of the OData model)
+  -c, --case|           Type pas or camel to Convert Property Name to PascalCase or CamelCase (Default: none)
+  -a, --attribute|     Type all attributes separated by one or more space. Allowed words are: key required json table. that is equivalant to the options: -k -q -j -t
+  -j, --Json|          (Default: False) Add [JsonProperty] Attribute, example:
