@@ -3,8 +3,7 @@
 The documentation is available at [CodePlex](http://odata2poco.codeplex.com/documentation)
 * [[CommandLine-Reference]]
 
-Samples of the generated code for Northwind OData Service:
+Samples:
 
-Default generation of the model
+Default model
 
-Generation of navigation properties  using -n option:
