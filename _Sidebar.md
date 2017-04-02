@@ -1,9 +1,9 @@
 * [[home]]
 * [[CommandLine-Reference]]
 
-Samples:
+**Samples:**
 
-[[NorthwindModel-V4]]
+* [[Default Generation|NorthwindModel-V4]]
 
-[[NorthwindModel-V4-n]]
+* [[Generation of Navigation properties using -n option|NorthwindModel-V4-n]]
 
