@@ -6,4 +6,5 @@
 * [[Default Generation|NorthwindModel-V4]]
 
 * [[Navigation with -n |NorthwindModel-V4-n]]
+* [[JsonPropert with canelCase|NorthwindModel-V4-j-camel]]
 
