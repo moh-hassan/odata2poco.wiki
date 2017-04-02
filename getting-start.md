@@ -49,7 +49,8 @@ Type the following command by adding the option -n
 
 or you can merge the options as below:
 
-     o2pgen -nr http://services.odata.org/V4/Northwind/Northwind.svc/ -n
+     o2pgen -nr http://services.odata.org/V4/Northwind/Northwind.svc/ 
+
 It's simple. Is it?
 
 The next sections describe how to control code generation based on your needs and model usage.
