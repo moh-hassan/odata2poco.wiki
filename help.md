@@ -1,8 +1,9 @@
 
 To get the help screen of the OData2Poco CLI, just run the following command:
-o2pgen -help
-o2pgen -h
-o2pgen -?
+
+      o2pgen -help    
+      or   o2pgen -h
+      or   o2pgen -?
 
 The following options are displayed with description:
 
