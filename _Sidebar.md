@@ -1,4 +1,5 @@
 * [[home]]
+* [[Getting started|getting-start]]
 * [[CommandLine-Reference]]
 
 **Samples of generated code:**
