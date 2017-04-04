@@ -1,7 +1,10 @@
 ### Command Line Reference:
+
 You can use the short name prefixed by one dash e.g -r or the long name prefixed by double dash e.g --url
 The only required option is -r.
-The following table describe the different options.
+
+The following table describe the different options:
+
 
 option | Description
 -------|---------
