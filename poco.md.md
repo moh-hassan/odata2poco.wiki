@@ -2,11 +2,11 @@
 
 run the command:
 
-        o2pgen -lv -r http://services.odata.org/V4/Northwind/Northwind.svc 
+        o2pgen -l -r http://services.odata.org/V4/Northwind/Northwind.svc 
 
 A list of the name of POCO is generated with url link to OData service.
 
-IF you browse the link, you get Json Data
+If you browse the link, you get Json Data
 
 
 POCO classes (count: 26)
