@@ -1,4 +1,4 @@
-# Welcome to the OData2Poco 
+# Welcome to OData2Poco 
 
 Getting POCO classes from OData feeds with the control of code generation  has never been easier than using OData2Poco Commandline tool (CLI).
 
