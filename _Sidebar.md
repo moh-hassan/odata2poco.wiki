@@ -11,4 +11,5 @@
 * [[JsonProperty with camelCase|NorthwindModel-V4-j-camel]]
 * [[Attributes:key required table|NorthwindModel-V4-key]]
 * [[Xml MetaData|xml-metadata.md]]
+* [[List of POCO|poco.md]]
 
