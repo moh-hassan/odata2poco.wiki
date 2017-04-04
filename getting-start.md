@@ -9,7 +9,7 @@ The instructions contained here will help you to use OData2Poco commandline (o2p
 
 **Download**
 
-OData2Poco commandline (o2pgen.exe) (currently v2.2.1) can be downloaded from nuget site.
+OData2Poco commandline (o2pgen.exe) (Last Version [![NuGet](https://img.shields.io/nuget/v/OData2Poco.svg)](https://www.nuget.org/packages/OData2Poco.CommandLine/)) can be downloaded from nuget site.
 
 In  Visual Studio,write this command at Package Manager Console:
 
