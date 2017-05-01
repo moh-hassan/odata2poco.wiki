@@ -1,4 +1,5 @@
 * [[home]]
+* [[Features]]
 * [[Getting started|getting-start]]
 * [[CommandLine-Reference]]
 * [[Help Screen|help]]
