@@ -10,7 +10,7 @@ The instructions contained here will help you to use OData2Poco commandline in a
 
 **Current Version:**
 
-Nuget : [![NuGet](https://img.shields.io/nuget/v/OData2Poco.svg)](https://www.nuget.org/packages/OData2Poco.CommandLine/)
+Nuget: [![NuGet](https://img.shields.io/nuget/v/OData2Poco.svg)](https://www.nuget.org/packages/OData2Poco.CommandLine)
 
 Chocolatey: [![Chocolatey](https://img.shields.io/chocolatey/v/odata2poco-commandline.svg)](https://chocolatey.org/packages/odata2poco-commandline)
 
