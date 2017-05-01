@@ -1,27 +1,36 @@
 ## Getting started ##
 
-Getting POCO class Model with control of code generation from OData feeds has never been easier than using OData2Poco Commandline tool (CLI). 
+Getting POCO class Model with control of code generation from OData feeds has never been easier than using OData2Poco Commandline tool (a.k.a o2pgen.exe). 
 
 OData2Poco CLI allows you to create POCO classes in just a few seconds.
 
 The instructions contained here will help you to use OData2Poco commandline (o2pgen.exe) in short time and with little effort.
 
 
-**Download**
+**Install from nuget gallery**
 
-OData2Poco commandline (o2pgen.exe) (Last Version [![NuGet](https://img.shields.io/nuget/v/OData2Poco.svg)](https://www.nuget.org/packages/OData2Poco.CommandLine/)) can be downloaded from nuget site.
+OData2Poco commandline (o2pgen.exe) can be installed from either nuget gallery or Chocolatey gallery.
 
-In  Visual Studio,write this command at Package Manager Console:
+In  Visual Studio,run this command at Package Manager Console:
 
-      PM> Install-Package OData2Poco.CommandLine
+      Install-Package OData2Poco.CommandLine
 
 The program o2pgen.exe (one file) is installed in a folder named o2p.
+
+**Install from Chocolatey Gallery**
+
+Run the following command from cmd window shell:
+
+         choco install odata2poco-commandline
+
+choco add o2pgen.exe to the path of the machine, and you can run it without path
+
 
 **Generating the model with minimal (no configuration):**
 
 To generate POCO classes for the service "http://services.odata.org/V4/Northwind/Northwind.svc", type the following command:
 
-     o2p\o2pgen -r http://services.odata.org/V4/Northwind/Northwind.svc/
+     o2pgen -r http://services.odata.org/V4/Northwind/Northwind.svc/
 
 Now, you find the following text in the console:
 
