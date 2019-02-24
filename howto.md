@@ -61,8 +61,40 @@ use for for camelCase:   ` -c camel`
 **Note**: to use PasCase, use the option: `-c pas`
 
  
+Example to show all supported attributes:
 
-----------
+      -a   key req json tab dm proto  display db
+
+          1) key    add  [Key]  to  properties           
+          2) req    add  [Required]  to  properties
+          3) tab    add  [Table("Airlines")] to  class
+          4)  dm   add [DataMember]   to  properties
+	            add [DataContract] to  class
+          5)proto   add  [ProtoMember(n)] where n is a serial number to  properties
+          6) display  add [Display(Name = "Airline Code")] to  properties
+          7) db add the three  attributes  of key , req, tab as described above
+ 
+		[Table("Airlines")]
+		[DataContract]
+		[ProtoContract]
+		public partial class Airline
+		{
+		    [Key]
+		    [Required]
+		    [JsonProperty(PropertyName = "AirlineCode")]
+		    [DataMember]
+		    [ProtoMember(1)]
+		    [Display(Name = "Airline Code")]
+		    public virtual string AirlineCode {get;set;} //PrimaryKey not null
+	
+		    [JsonProperty(PropertyName = "Name")]
+		    [DataMember]
+		    [ProtoMember(2)]
+		    [Display(Name = "Name")]
+		    public virtual string Name {get;set;} 	
+		  }
+ 
+
 
 
   

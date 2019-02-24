@@ -1,6 +1,7 @@
 * [[home]]
 * [[Features]]
 * [[Getting started|getting-start]]
+* [[Authorization|authorize]]
 * [[CommandLine-Reference]]
 * [[Help Screen|help]]
 * [[How to|howto]]
