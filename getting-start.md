@@ -63,3 +63,16 @@ or you can merge the options as below:
 It's simple. Is it?
 
 The next sections describe how to control code generation based on your needs and model usage.
+
+### Using the net-core Global tool dotnet-o2pgen
+dotnet Global tool (OData2Poco.dotnet.o2pgen V3.0.3) is published on 1 Feb, 2019
+You can install by runing the command:
+
+        dotnet tool install --global OData2Poco.dotnet.o2pgen --version 3.0.3 
+
+You can run :
+
+        dotnet o2pgen -r http://services.odata.org/V4/Northwind/Northwind.svc  -v
+
+You have the same options of the console tool: o2pgen
+

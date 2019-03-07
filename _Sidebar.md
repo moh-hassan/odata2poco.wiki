@@ -2,6 +2,7 @@
 * [[Features]]
 * [[Getting started|getting-start]]
 * [[Authorization|authorize]]
+* [[Developing with OData2Poco|Develop]]
 * [[CommandLine-Reference]]
 * [[Help Screen|help]]
 * [[How to|howto]]
