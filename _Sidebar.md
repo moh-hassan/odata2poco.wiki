@@ -2,6 +2,7 @@
 * [[Features]]
 * [[Getting started|getting-start]]
 * [[Authorization|authorize]]
+* [[Proxy Server|proxy]]
 * [[Developing with OData2Poco|Develop]]
 * [[CommandLine-Reference]]
 * [[Help Screen|help]]
@@ -9,10 +10,6 @@
 
 **Samples of generated code:**
 
-* [[Default Generation|NorthwindModel-V4]]
-* [[Navigation with -n |NorthwindModel-V4-n]]
-* [[JsonProperty with camelCase|NorthwindModel-V4-j-camel]]
-* [[Attributes:key required table|NorthwindModel-V4-key]]
-* [[Xml MetaData|xml-metadata.md]]
-* [[List of POCO|poco.md]]
+* [[Sample of code generation|sample]]
+
 

@@ -9,25 +9,28 @@ The supported authorizations are:
 - Bearer Token
 - Basic auth
 - OAuth 2.0 
+- Windows NTLM authentication.
+- Microsoft Digest authentication.
+- Integrated Windows Authentication, enabling users to log in with their Windows credentials.
 
-*note: OAuth2 is supported by o2pgen v3.1.0*
+*Note: OAuth2 is supported by o2pgen v3.1.0+*
    
 ### Bearer Token
 A bearer token is a security token. Any user with a bearer token can use it to access data resources without using a cryptographic key.
 
 To use a bearer token:
-Enter in the commandline the value of the token as a password parameter:
+Enter in the commandline the value of the token as a password parameter using the short/or long options:
 
-        -p token
-        --password token
+        -p my_token -o token
+        --password my_token --outh token
    
 ### Basic Auth
 Basic Auth is an authorization type that requires a verified username and password to access OData resource.
 To use Basic Auth:   
 Enter the value of the username as and the password parameter:
 
-      -u username -p password
-      --user username --password mysecret
+      -u username -p password -o token
+      --user username --password mysecret --outh token
 
 
 ### OAuth 2.0
@@ -94,6 +97,19 @@ If you get the access_token using postman tool, you can use it as a password opt
 
      set token=aaa-bbb-cccee
      o2pgen -r https://abc-123456devaos.cloudax.dynamics.com  -o token -p %token%
+
+###Windows NTLM authentication
+Enter the Following parameters:
+
+          -o ntlm -u username -p password --domain your_domain
+
+###Microsoft Digest authentication
+Enter the Following parameters:
+
+          -o digest -p token 
+
+###Integrated Windows Authentication
+If you are logged to the windows domain Active Directory, you can login without passing login parameters. By default outh=none.
 
 
 **Testing Environment:**
