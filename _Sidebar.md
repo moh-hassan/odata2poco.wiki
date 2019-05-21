@@ -4,6 +4,7 @@
 * [[Controlling code generation|generation]]
 * [[Authorization|authorize]]
 * [[Using Proxy Server|proxy]]
+* [[Using Plugin Attributes|plugin]]
 * [[Developing with OData2Poco|Develop]]
 * [[CommandLine-Reference]]
 * [[Help Screen|help]]
