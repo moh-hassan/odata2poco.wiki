@@ -1,4 +1,4 @@
-## Getting started ##
+## Getting started
 
 Getting POCO class Model with control of code generation from OData feeds has never been easier than using OData2Poco Commandline tool (a.k.a o2pgen.exe). 
 
@@ -64,7 +64,12 @@ It's simple. Is it?
 
 The next sections describe how to control code generation based on your needs and model usage.
 
-### Using the net-core Global tool dotnet-o2pgen
+## See Also
+
+- To filter the model and narrow the generated classes, see [[--include|CommandLine-Reference#--include]]
+- [[All commandline Options|CommandLine-Reference]]
+
+## Using the net-core Global tool dotnet-o2pgen
 dotnet Global tool (OData2Poco.dotnet.o2pgen V3.0.3) is published on 1 Feb, 2019
 You can install by runing the command:
 
