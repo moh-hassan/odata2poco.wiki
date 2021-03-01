@@ -34,7 +34,7 @@ Option  | Description
 -m, --namespace     |    A namespace prefix for the OData namespace
 -c, --case    | (Default: none) Type pas or camel to Convert Property Name to PascalCase or CamelCase.
 --entity-case  | (Default: none) Type pas or camel to Convert Entity Name to PascalCase or CamelCase
--a, --attribute   |      Attributes, Allowed values: key, req, json,tab,dm,proto,db,display
+-a, --attribute   |      Attributes, Allowed values: key, req, json, tab, dm, proto, db, display, max, json3, [see Examples](AttributeExamples.md)
 -g, --gen-project | Generate a class library (.Net Standard) project csproj/vbproj.
  --include  | Filter the Entities by FullName, case insensitive. Use space delimited list of entity names. Name may include the special characters *  and ?. The char *  represents a string of characters and ? match any single char. [see examples](#--include)
  

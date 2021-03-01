@@ -7,6 +7,7 @@
 * [[Using Plugin Attributes|plugin]]
 * [[Developing with OData2Poco|Develop]]
 * [[CommandLine-Reference]]
+* [[AttributeExamples]]
 * [[Help Screen|help]]
 * [[How to|howto]]
 
