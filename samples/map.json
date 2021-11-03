@@ -1,0 +1,22 @@
+{
+    "ClassNameMap": [{
+            "OldName": "City",
+            "NewName": "a0_City"
+        }, {
+            "OldName": "Location",
+            "NewName": "a0_Location"
+        }
+    ],
+    "PropertyNameMap": {
+        "City": [{
+                "OldName": "Name",
+                "NewName": "f02_Name"
+            }
+        ],
+        "All": [{
+                "OldName": "^Name$",
+                "NewName": "Short_Name"
+            }
+        ]
+    }
+}
