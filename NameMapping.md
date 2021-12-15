@@ -129,6 +129,7 @@ It's required to rename the following classes of  the model in  the service :
 ```
 
 You can download the [template](./samples/map.json) for rename Map file and edit it.
+You can write string values with double or single quotes and add comments like c#.
 
 `ClassNameMap ` is array 
 
