@@ -8,6 +8,7 @@
 * Support OData service version V1..V4
 * Code generation is controlled by setting different options:
 
+  *  Support Nullable reference type of c# 8.
   *  Add Key, Required Attributes to the properties.
   * Add JsonProperty Attribute to the properties.
   * Add Table Attribute to the class.
@@ -20,8 +21,10 @@
   * Add primary key/mandatory comments to the properties of the class. .
 * Save metadata and generated code to a user defined file name.
 * Support .NET 4.5 or higher
+* Support .NET core 6 
 * Support Windows or Linux (Mono)
 * Packaged as a Class library and CommandLine tool (one executable file o2pgen.exe) and can be installed from nuget gallery or Chocolatey gallery.
 * Generating CSharp POCO classes. Other languages may be supported in the near future based on the community needs.
     MIT License.
+* Odata feeds can be http(s) or Meta xml files or remote xml files.
 

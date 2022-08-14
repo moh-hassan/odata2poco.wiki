@@ -2,6 +2,7 @@
 * [[Features]]
 * [[Getting started|getting-start]]
 * [[Controlling code generation|generation]]
+* [[Enable Nullable Reference type of c# 8|Enable-nullable-ref-type]] 
 * [[Name Map|NameMapping]]
 * [[Authorization|authorize]]
 * [[Using Proxy Server|proxy]]

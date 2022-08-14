@@ -46,6 +46,7 @@ Option  | Description
 -v, --verbose    |       Prints C# code to the standard output.
 -h, --header  |          print  http header of the service to the standard output.
 -l, --list  |            List POCO classes to standard output.
+-B, --enable-nullable-reference  |  Enable nullable for all reference types including option -b for primitive  types by adding ? to types
 --help  |                Display this help screen.
 --version |              Display version information.
 

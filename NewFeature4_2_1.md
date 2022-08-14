@@ -83,3 +83,6 @@ dotnet.exe o2pgen -r $url  -v --read-write
 set url=https://services.odata.org/TripPinRESTierService
 o2pgen -r %url%  -v --read-write
 ```
+
+#### Support remote xml files
+OData2poc can generate Poco classes from a remote http(s) xml meta files.
