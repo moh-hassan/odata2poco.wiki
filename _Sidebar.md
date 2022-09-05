@@ -1,4 +1,5 @@
 * [[home]]
+* [[OData2Poco Next]]
 * [[Features]]
 * [[Getting started|getting-start]]
 * [[Controlling code generation|generation]]
@@ -16,7 +17,7 @@
 * [[Help Screen|help]]
 * [[How to|howto]]
 * [[New Feature 4.2.1|NewFeature4_2_1]]
-* [[OData2Poco Next]]
+
 
 **Samples of generated code:**
 

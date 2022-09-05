@@ -62,7 +62,13 @@ or you can merge the options as below:
 
 It's simple. Is it?
 
+Show screen capture:
+
+<img src="Animation2.gif" alt="o2pgen" width="700" height="400"/>
+<!--![alt text](Animation2.gif "Title") -->
+
 The next sections describe how to control code generation based on your needs and model usage.
+
 
 ## See Also
 

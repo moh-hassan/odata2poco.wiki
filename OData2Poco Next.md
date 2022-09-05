@@ -15,6 +15,8 @@ The nightly packages can be downloaded from `myget.org`
  
 ## How to use the new features:
 
+
 - [Class with init-only properties](https://github.com/moh-hassan/odata2poco/wiki/init-only)
 - [Generating record type](https://github.com/moh-hassan/odata2poco/wiki/record-type)
 - [OpenApi Specification](https://github.com/moh-hassan/odata2poco/wiki/OpenApi-Specification)
+
