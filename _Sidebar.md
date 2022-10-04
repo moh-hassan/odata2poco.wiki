@@ -1,12 +1,12 @@
 * [[home]]
-* [[OData2Poco Next]]
+* [[Announcing V5.0.1|v5_0_1]]
 * [[Features]]
-* [[Getting started|getting-start]]
-* [[Controlling code generation|generation]]
+* [[Getting started with c# generation|getting-start]]
+* [[Controlling c# code generation|generation]]
+* [[Model Filter|filter]]
 * [[Enable Nullable Reference type of c# 8|Enable-nullable-ref-type]] 
 * [[Class with Init-Only Properties (c# 9)|init-only]]
 * [[Record-Type (c# 9)|record-type]]
-* [[OpenApi Specification]]
 * [[Name Map|NameMapping]]
 * [[Authorization|authorize]]
 * [[Using Proxy Server|proxy]]
@@ -14,6 +14,7 @@
 * [[Developing with OData2Poco|Develop]]
 * [[CommandLine-Reference]]
 * [[AttributeExamples]]
+* [[typescript generation|typescript]]
 * [[Help Screen|help]]
 * [[How to|howto]]
 * [[New Feature 4.2.1|NewFeature4_2_1]]
@@ -21,6 +22,6 @@
 
 **Samples of generated code:**
 
-* [[Sample of code generation|sample]]
+* [[Sample of c# code generation|sample]]
 
 

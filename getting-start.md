@@ -87,3 +87,20 @@ You can run :
 
 You have the same options of the console tool: o2pgen
 
+### Run the global tool using Msbuild Task
+ You can auto run `dotnet o2pgen` from within MsBuild Task and save code in the project folder.
+
+ Add the next Msbuild target to your project and modify command parameters as needed.
+ When the property `EnableCodeGeneration` is set to `false`, no code is generated.
+ The generated code is saved to file `northwind.cs` in the folder Model in the root of the project.
+
+ ```xml
+<Target Name="GenerateCode" BeforeTargets="Build">
+		<PropertyGroup>
+			<EnableCodeGeneration>true</EnableCodeGeneration>
+		</PropertyGroup>
+		<Exec  Condition="$(EnableCodeGeneration)"
+		  Command="dotnet o2pgen -r http://services.odata.org/V4/Northwind/Northwind.svc/ -f  $(MSBuildProjectDirectory)\Model\northwind.cs -B">
+		</Exec>
+	</Target>
+ ```    

@@ -7,7 +7,7 @@ OData2Poco CLI allows you to create POCO classes in just a few seconds.
 The instructions contained here will help you to use OData2Poco commandline in a short time and with little effort.
 
 - [[Getting started|getting-start]]
-- [[OData2Poco Next]]
+- [[typescript generation|typescript]]
 
 **Current Version:**
 
