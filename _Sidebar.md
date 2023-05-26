@@ -1,5 +1,5 @@
 * [[home]]
-* [[Announcing V5.1.0|v5_1_0]]
+* [[Announcing V6.0.0|v6_0_0]]
 * [[Features]]
 * [[Getting started with c# generation|getting-start]]
 * [[Controlling c# code generation|generation]]
@@ -20,7 +20,7 @@
 * [[New Feature 4.2.1|NewFeature4_2_1]]
 
 ## Announcement
-* [[Announcing V5.1.0|v5_1_0]]
+* [[Announcing V6.0.0|v6_0_0]]
 * [[Announcing V5.0.1|v5_0_1]]
 
 **Samples of generated code:**
