@@ -153,4 +153,91 @@ O2pgen in OAuth2 is tested with the following service:
 -  Google Oauth2
 
 
+ ----------------------------------
+
  
+## Allow setting of SSL-TLS protocols
+The option `--ssl', enable the specified TLS protocol when making HTTPS requests. 
+
+Allowed Valid values are: Tls, Tls11, Tls12, Tls13. 
+By default, all available protocols are enabled. 
+Note that enabling older, less secure protocols like TLS 1.0 or TLS 1.1 may pose a security risk. Consult with your system administrator or IT department if you're not sure which protocol to use.
+
+### Example
+Enables TLS 1.2 for HTTPS requests.
+```
+o2pgen.exe --ssl tls12
+```
+
+### Example
+Enables TLS 1.1 and TLS 1.2  for HTTPS requests.
+```
+o2pgen.exe --ssl tls11,tls12
+```
+
+
+**Note:**
+
+Users may need to run the command prompt or terminal window with elevated privileges (i.e., "Run as administrator") in order to use the `--ssl` option, depending on the security settings of their system.
+
+*When this option is useful*
+
+Enabling specific TLS protocols can be useful in certain situations, such as:
+
+1. Encountering compatibility issues: Some servers or clients may be configured to use older TLS protocols that are not compatible with newer protocols. In this case, you may need to enable an older TLS protocol, such as TLS 1.0 or TLS 1.1, in order to establish a connection.
+
+2. Compliance with security policies: Some organizations may have strict security policies that require the use of specific TLS protocols. In this case, you may need to enable a specific TLS protocol in order to comply with these policies.
+
+3. Performance optimization: In some cases, enabling specific TLS protocols can improve the performance of your application by reducing the overhead of the TLS handshake. For example, TLS 1.3 introduces a number of performance optimizations that can reduce the latency and improve the throughput of HTTPS requests.
+
+Note that enabling older, less secure TLS protocols like TLS 1.0 or TLS 1.1 should be done with caution, as it can make your application vulnerable to security threats. You should only enable these protocols if you have a specific need to do so, and you should consider upgrading your server or client software to support newer, more secure TLS protocols.
+
+-----
+
+
+## Allow to Skip Certification Check in http connection
+
+The help text:
+```
+-S, --skip-check                   Skips certificate validation checks that include all validations such as trusted root authority, expiration, ... .
+ ```
+
+ Ignore SSL certificate errors when making HTTPS requests. This option can be useful for testing or when connecting to a server with a self-signed certificate.
+Use this option only when you're sure that you trust the server you're connecting to, and you understand the implications of ignoring SSL certificate errors.
+*When this option is useful:*
+- This option can be useful for testing or when connecting to a server with a self-signed certificate.
+- This option should not be used in production environments (except you trust the server)
+
+- If you're not sure whether you should use this option, consult with your system administrator or IT department.
+
+
+------
+
+## Allow to specify Http header in Odata http connection with the computing of base64
+
+The  New option: `--http-header` or `-H` enable to pass http header to httpClient. Http Header as a list of key/value pair separated by ';' e.g. key1:value1;ky2:value2.
+
+#### Example
+This example show how to pass Bearer token for Authorization and  extra headers. (Note that auth is none).
+
+```
+o2pgen --url http://localhost/odata --auth none ^
+--http-header "Authorization=Bearer %token%";key1=123;key2=abc
+```
+
+Also, header can be entered using the repeating option like:
+
+On Windows:
+```
+ -H "Authorization=Bearer %token%" ^
+ -H key1=123  ^
+ -H key2=abc
+```
+
+On Linux/Mac:
+
+```
+ -H "Authorization=Bearer %token%" \
+ -H key1=123  \
+ -H key2=abc
+```

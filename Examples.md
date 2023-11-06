@@ -1,0 +1,14 @@
+
+These examples are available in dotnetfiddle.net
+
+## CSharp examples
+- [odata2poco filter](https://dotnetfiddle.net/cSRx1Z)
+- [Nullable reference type](https://dotnetfiddle.net/UNXIJb)
+- [Odata2Poco  example using remote xml file](https://dotnetfiddle.net/r3zsHw)
+- [OData2Poco demo](https://dotnetfiddle.net/LSSwIS)
+- [Renaming  properties and classes](https://dotnetfiddle.net/qgfrcx)
+- [using json configuration setting](https://dotnetfiddle.net/eD9bqN)
+
+## TypeScript
+- [Generate MultiFiles typescript using OData2Poco](https://dotnetfiddle.net/OIL82c)
+- [Generate singleFile typescript using OData2Poco](https://dotnetfiddle.net/9nmSYx)
