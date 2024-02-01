@@ -241,3 +241,6 @@ On Linux/Mac:
  -H key1=123  \
  -H key2=abc
 ```
+
+## Using Proxy Server
+[Read](proxy)
