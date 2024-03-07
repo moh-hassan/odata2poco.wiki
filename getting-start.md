@@ -20,6 +20,26 @@ It can be installed and executed in different ways.
 - Click `Download package`  link.
 - Extract tools/o2pgen.exe to a local folder and run it.
 
+You can use the next powershell code to automate  downloading and extract o2pgen.exe
+```
+param ($version)
+if ($version -eq $null){
+	$url="https://www.nuget.org/api/v2/package/OData2Poco.CommandLine"  
+} 
+else {	
+	$url="https://www.nuget.org/api/v2/package/OData2Poco.CommandLine/$version"
+}
+
+$tempFilePath = Join-Path $env:temp 'OData2Poco.CommandLine.nupkg'
+#Invoke-RestMethod -Uri $url -OutFile $tempFilePath
+curl.exe -s -L -o $tempFilePath -L $url
+7z e  -y $tempFilePath '-i!tools\o2pgen.exe' 
+& ./o2pgen.exe --version
+
+```
+
+>NOTE: Also you can download o2pgen.exe from github Release at: https://github.com/moh-hassan/odata2poco/releases
+
 ## 2) Install using NuGet.exe 
 ```
 nuget.exe install OData2Poco.CommandLine -ExcludeVersion
@@ -151,17 +171,19 @@ The next sections describe how to control code generation based on your needs an
 
 ## Using the net-core Global tool dotnet-o2pgen
 dotnet Global tool (OData2Poco.dotnet.o2pgen) is available.
+*Requirments*: net6 runtime. 
+It can run in Windows /Linux and MacOs
 
 You can install by runing the command:
 
         dotnet tool install --global OData2Poco.dotnet.o2pgen 
 
-To update 
-You can run :
+To use, you can run :
 
         dotnet o2pgen -r http://services.odata.org/V4/Northwind/Northwind.svc  -v
 
-You have the same options of the console tool: o2pgen
+You have the same options of the console tool: o2pgen.exe
+
 
 ## 2) Run the o2pgen global dotnet tool using Msbuild Task
 
