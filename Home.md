@@ -8,7 +8,7 @@ The instructions contained here will help you to use OData2Poco commandline in a
 
 - [[Getting started|getting-start]]
 - [[typescript generation|typescript]]
-- [[Announcing V6.0.0|v6_0_0]]
+- [[Announcing V6.3.1|v6_3_1]]
 
 **Current Version:**
 

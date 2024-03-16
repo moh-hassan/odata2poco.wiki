@@ -9,6 +9,7 @@
 * [[Model Filter|filter]]
 * [[Enable Nullable Reference type of c# 8|Enable-nullable-ref-type]] 
 * [[Class with Init-Only Properties (c# 9)|init-only]]
+* [[Generating Constructor |Constructor]]
 * [[Record-Type (c# 9)|record-type]]
 * [[Name Map|NameMapping]]
 * [[Securing Password|Securing_Password]]
@@ -24,6 +25,7 @@
 * [[New Feature 4.2.1|NewFeature4_2_1]]
 
 ## Announcement
+* [[Announcing V6.3.1|v6_3_1]]
 * [[Announcing V6.0.0|v6_0_0]]
 * [[Announcing V5.0.1|v5_0_1]]
 

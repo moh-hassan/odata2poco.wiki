@@ -143,6 +143,18 @@ o2pgen.exe -r $url -o none
 o2pgen.exe -r $url 
 ```
 
+**Securing password**
+
+To avoid passing password in the commandLine argument, store it in Environment variable and use it instead:
+example
+
+
+ ```   --password  %PasswordVar% ``` in Windows
+
+ ```   --password  %PasswordVar%  ``` in Linux/MacOs
+
+ OS auto resolve these environment variables in the commandline and o2pgen read it.
+ 
 **Testing Environment:**
 
 O2pgen in OAuth2 is tested with the following service:
@@ -242,5 +254,5 @@ On Linux/Mac:
  -H key2=abc
 ```
 
-## Using Proxy Server
-[Read](proxy)
+## See Also
+[Using Proxy Server](proxy)
