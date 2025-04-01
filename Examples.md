@@ -9,6 +9,8 @@ These examples are available in dotnetfiddle.net
 - [Renaming  properties and classes](https://dotnetfiddle.net/qgfrcx)
 - [using json configuration setting](https://dotnetfiddle.net/eD9bqN)
 - [OData2Poco: User defined attributes](https://dotnetfiddle.net/LSSwIS)
+- [Generate Constructor](https://dotnetfiddle.net/3inmWN)
+
 
 ## TypeScript
 - [Generate MultiFiles typescript using OData2Poco](https://dotnetfiddle.net/OIL82c)
