@@ -8,6 +8,7 @@ The supported authorizations are:
 - No Auth
 - Bearer Token
 - Basic auth
+- Cookie-Based Authentication (Session-Based Authentication)
 - OAuth 2.0 
 - Windows NTLM authentication.
 - Microsoft Digest authentication.
@@ -36,6 +37,22 @@ Enter the value of the username as and the password parameter:
       -u username -p password -o basic
       --user username --password mysecret --outh token
 
+
+### Cookie-Based Authentication (Session-Based Authentication) 
+In this type of authentication, the client sends a request to the login endpoint with Basic Authentication (username/password).
+
+Then the server validates credentials and responds with a session cookie (e.g., Set-Cookie header). Client Uses Cookie for next Requests to OData resource Url.
+
+To use this feature, you need to provide the login option, for example, SAP users, command can be:
+
+```
+o2pgen --login https://sapes5.sapdevcenter.com -r https://https://sapes5.sapdevcenter.com/my_odata/service
+
+```
+
+
+This feature can help users of SAP OData services to login using Basic Authentication (username/password) combined with session cookies for subsequent requests, especially in SAP NetWeaver Gateway or SAP S/4HANA systems.
+It is supported in v 6.4.0
 
 ### OAuth 2.0
 OAuth 2.0 is an authorization type that enables you to connect to OData service without exposing your password.
