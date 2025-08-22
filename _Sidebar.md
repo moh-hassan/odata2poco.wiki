@@ -20,6 +20,7 @@
 * [[CommandLine-Reference]]
 * [[AttributeExamples]]
 * [[typescript generation|typescript]]
+* [[OData with DTD section|Dtd]]
 * [[Help Screen|help]]
 * [[How to|howto]]
 * [[New Feature 4.2.1|NewFeature4_2_1]]
